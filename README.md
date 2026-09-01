@@ -5,7 +5,7 @@ I'm a silly lil' transfem, coming from Germany!
 - I am beginning to learn ~~Rust~~ Python and I know a bit of HTML/CSS! ^^
 - I am looking for what to do... as I don't have anything to do.
 - You can reach me via:<br>
-Discord: vivonix.dc<br>
+Discord: fem.tags<br>
 Email: vivonixde@proton.me
 
 Projects I'm involved in, in and outside of GitHub:

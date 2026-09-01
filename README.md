@@ -9,7 +9,7 @@ Discord: vivonix.dc<br>
 Email: vivonixde@proton.me
 
 Projects I'm involved in, in and outside of GitHub:
-- Beta Tester for Chel Hero, made by Mickelräven!
+- Beta Tester for Chel Hero, a Guitar Hero mod made by Mickelräven!
 
 <!--
 **Vivonix/Vivonix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

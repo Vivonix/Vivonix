@@ -1,11 +1,11 @@
-## Haiii! My name is Vivian / Vivonix!
+## Haiii! My name is Patchwork, also known as Vivonix!
 
-I'm a silly lil' transfem, coming from Germany!
+I'm a random person coming from Germany!
 
-- I am beginning to learn ~~Rust~~ Python and I know a bit of HTML/CSS! ^^
+- I am beginning to learn ~~Rust~~ Python and I know some HTML/CSS! ^^
 - I am looking for what to do... as I don't have anything to do.
 - You can reach me via:<br>
-Discord: vivonix.dc<br>
+Discord: patchwork_dc<br>
 Email: vivonixde@proton.me
 
 Projects I'm involved in, in and outside of GitHub:

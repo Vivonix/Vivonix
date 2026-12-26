@@ -6,7 +6,7 @@ I'm a random person coming from Germany!
 - I am looking for what to do... as I don't have anything to do.
 - You can reach me via:<br>
 Discord: patchwork_dc<br>
-Email: vivonixde@proton.me
+Email: non-functional at the moment!
 
 
 <!--

@@ -1,6 +1,6 @@
 ## Haiii! My name is Patchwork, also known as Vivonix!
 
-- high school student from germany, interested in IT and planning to study/pursue it soon.
+- school student (realschule) from germany, interested in IT and planning to study/pursue it soon.
 
 - i am currently learning ~~Rust~~ Python and i know some HTML/CSS! ^^
 - i am looking for what to do... as i don't have anything to do. -.-

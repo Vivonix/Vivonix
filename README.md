@@ -1,12 +1,12 @@
 ## Haiii! My name is Patchwork, also known as Vivonix!
 
-I'm a random person coming from Germany!
+- high school student from germany, interested in IT and planning to study/pursue it soon.
 
-- I am beginning to learn ~~Rust~~ Python and I know some HTML/CSS! ^^
-- I am looking for what to do... as I don't have anything to do.
+- i am currently learning ~~Rust~~ Python and i know some HTML/CSS! ^^
+- i am looking for what to do... as i don't have anything to do. -.-
 - You can reach me via:<br>
 Discord: patchwork_dc<br>
-Email: non-functional at the moment!
+Email: vivonixde@proton.me
 
 
 <!--
